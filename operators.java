@@ -1,0 +1,15 @@
+public class operators {
+    public static void main(String[] args) {
+        int a =10;
+        int b =5;
+        int c =20;
+        System.out.println("Addition :" + "a+b =" + (a+b) + ", a+c =" + (a+c) + ", b+c =" + (b+c));
+        System.out.println("Subtraction :" +"a-b =" + (a-b) + ", a-c =" + (a-c) + ", c-b =" + (c-b));
+        System.out.println("Multiplication :" +"a*b =" + (a*b) + ", a*c =" + (a*c) + ", c*b =" + (c*b));
+        System.out.println("Division :" +"a/b =" + (a/b) + ", a/c =" + (a/c) + ", c/b =" + (c/b));
+        System.out.println("Modulo :" +"a%b =" + (a%b) + ", a%c =" + (a%c) + ", c%b =" + (c%b));
+    }
+}
+
+
+
